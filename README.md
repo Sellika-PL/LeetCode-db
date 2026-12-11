@@ -48,6 +48,7 @@
 | [0205-isomorphic-strings](https://github.com/Sellika-PL/LeetCode-db/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/Sellika-PL/LeetCode-db/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sellika-PL/LeetCode-db/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/Sellika-PL/LeetCode-db/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Sellika-PL/LeetCode-db/tree/master/0392-is-subsequence) |
 | [0709-to-lower-case](https://github.com/Sellika-PL/LeetCode-db/tree/master/0709-to-lower-case) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Sellika-PL/LeetCode-db/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -87,6 +88,7 @@
 | [0202-happy-number](https://github.com/Sellika-PL/LeetCode-db/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Sellika-PL/LeetCode-db/tree/master/0205-isomorphic-strings) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Sellika-PL/LeetCode-db/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/Sellika-PL/LeetCode-db/tree/master/0387-first-unique-character-in-a-string) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -169,4 +171,12 @@
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/Sellika-PL/LeetCode-db/tree/master/1952-three-divisors) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Sellika-PL/LeetCode-db/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Sellika-PL/LeetCode-db/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
