@@ -11,6 +11,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/Sellika-PL/LeetCode-db/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Sellika-PL/LeetCode-db/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Sellika-PL/LeetCode-db/tree/master/0485-max-consecutive-ones) |
+| [0566-reshape-the-matrix](https://github.com/Sellika-PL/LeetCode-db/tree/master/0566-reshape-the-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sellika-PL/LeetCode-db/tree/master/0977-squares-of-a-sorted-array) |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/Sellika-PL/LeetCode-db/tree/master/1354-construct-target-array-with-multiple-sums) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Sellika-PL/LeetCode-db/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -106,6 +107,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Sellika-PL/LeetCode-db/tree/master/0067-add-binary) |
+| [0566-reshape-the-matrix](https://github.com/Sellika-PL/LeetCode-db/tree/master/0566-reshape-the-matrix) |
 | [1929-concatenation-of-array](https://github.com/Sellika-PL/LeetCode-db/tree/master/1929-concatenation-of-array) |
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/Sellika-PL/LeetCode-db/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 ## Combinatorics
@@ -179,4 +181,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Sellika-PL/LeetCode-db/tree/master/0387-first-unique-character-in-a-string) |
+## Matrix
+|  |
+| ------- |
+| [0566-reshape-the-matrix](https://github.com/Sellika-PL/LeetCode-db/tree/master/0566-reshape-the-matrix) |
 <!---LeetCode Topics End-->
